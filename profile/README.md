@@ -14,7 +14,8 @@
 
 | Resource | Description | Link |
 | --- | --- | --- |
-| **Spectra Watch** | Interactive system demo with decision traces and timestamped alerts | [Launch demo](https://huggingface.co/spaces/puneetUMD/Spectra-Watch) |
+| **Spectra-Live Demo(Recorded Samples)** | Interactive system demo with decision traces and timestamped alerts | [Launch demo](https://huggingface.co/spaces/puneetUMD/Spectra-Watch) |
+| **Spectra-Live Demo (Self-Hosting)** | Self-host demo with decision traces and timestamped alerts | [Install demo](https://github.com/Spectra-Watch/spectra-live) |
 | **Spectra-30B-A3B** | Audiovisual decision model with merged weights, LoRA adapter and inference scorer | [Model card](https://huggingface.co/puneetUMD/Spectra-30B-A3B) |
 | **OmniDecisionBench** | Benchmark of 8,585 test decisions across ten categories | [Dataset card](https://huggingface.co/datasets/puneetUMD/OmniDecisionBench) |
 | **OmniDecisionBench Viewer** | Interactive exploration of benchmark questions and audiovisual evidence | [Dataset viewer](https://huggingface.co/spaces/puneetUMD/OmniDecisionBench-Viewer) |
