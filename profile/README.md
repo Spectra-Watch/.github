@@ -3,7 +3,7 @@
   <h3> Spectra-Live: Audiovisual Decision Modeling for Efficient Proactive Video Assistance </h3>
   <p><em>Continuous perception. Selective reasoning. Proactive assistance.</em></p>
   <p><a href="https://github.com/Spectra-Watch/spectra-live"><img alt="System code and installation" src="https://img.shields.io/badge/Code%20%26%20Install-24292f?style=for-the-badge&amp;logo=github"></a> <a href="https://spectra-watch.github.io/"><img alt="Project website" src="https://img.shields.io/badge/Project-Website-087c78?style=for-the-badge"></a> <a href="https://huggingface.co/spaces/puneetUMD/Spectra-Watch"><img alt="Recorded showcase" src="https://img.shields.io/badge/🤗-Showcase-f2c94c?style=for-the-badge"></a> <a href="https://huggingface.co/puneetUMD/Spectra-30B-A3B"><img alt="Model" src="https://img.shields.io/badge/🤗-Model-2563eb?style=for-the-badge"></a> <a href="https://huggingface.co/datasets/puneetUMD/OmniDecisionBench"><img alt="Dataset" src="https://img.shields.io/badge/🤗-Dataset-7c3aed?style=for-the-badge"></a></p>
-  <p><a href="https://huggingface.co/spaces/puneetUMD/OmniDecisionBench-Viewer">Benchmark viewer</a> · <a href="https://youtu.be/HcPuJaVO04s">Demo video</a></p>
+  <p><a href="https://huggingface.co/spaces/puneetUMD/OmniDecisionBench-Viewer">Benchmark viewer</a> · <a href="https://youtu.be/GhABTu6O_cA">Demo video</a></p>
   <p>Puneet Mathur · Dinesh Manocha<br>University of Maryland, College Park</p>
 </div>
 
